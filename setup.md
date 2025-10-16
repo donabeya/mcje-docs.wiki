@@ -31,5 +31,17 @@
 > 
 > また、異なるTailscale Networkであっても、デバイス共有機能を使えば通信が可能. よって、ポート開放せずにマイクラ鯖を公開可能（しかも暗号化されるので安心っつーわけですよ）
 
-## 2. 前提modのインストール
+## 2. modのインストール
+## 2.1 Fabric
+1. [https://fabricmc.net/use/installer/](https://fabricmc.net/use/installer/)からFabric loaderをダウンロード
+- **Download for Windows**を選択
 
+2. ダウンロードしたjarファイルを起動し、以下の設定でインストール。
+- Fabric loaderバージョン: `0.15.11`
+- Minecraftバージョン **1.20.1**
+
+## 2.2 MODファイル
+1. [このgoogle driveリンク](https://drive.google.com/drive/folders/1yzhj1PwvNntn8N7vom3CWsPfmvKskvFV)
+に飛んでmods.zipをダウンロード→解凍
+
+2. 中身のjarファイルを作成した起動構成のmodsディレクトリへコピー
