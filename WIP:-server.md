@@ -6,11 +6,13 @@
 ## ソフトウェア
 |ソフトウェア|バージョン|備考|
 |:--:|:--:|:--:|
-|Minecraftバージョン|1.21.1|on container|
-|Neoforge|2.1.213|on container|
+|Minecraftバージョン|1.21.1|マイクラサーバー本体|
+|Neoforge|2.1.213|Modローダー|
 |ArchLinux (OS)|latest|サーバーOS (Proxmox LXC)|
 |podman|latest|サーバー実行環境（コンテナ）|
 |packwiz|latest|MOD管理ツール|
+|Prometheus|latest|サーバー情報をAPIとしてぶん投げるやつ|
+|Grafana|latest|可視化ツール|
 
 ## ハードウェア
 
