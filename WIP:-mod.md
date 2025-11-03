@@ -22,8 +22,8 @@
 ### Packwiz installで導入
 
 1. [mcje-container](https://github.com/donabeya/mcje-container)からリポジトリをclone
-2. [packwiz-installer-bootstrap](https://github.com/packwiz/packwiz-installer-bootstrap/releases/tag/)をダウンロード
-    - Assetsの`packwiz-installer-bootstrap.jar`をクリックして任意の場所にダウンロード
+2. [packwiz-installer-bootstrap](https://github.com/packwiz/packwiz-installer-bootstrap/)をダウンロード
+    - Releaseから最新バージョンをクリック -> Assetsの`packwiz-installer-bootstrap.jar`をクリックして任意の場所にダウンロード
 3. ターミナルから上記の場所に移動して以下のコマンドを叩く
 
 ```sh
