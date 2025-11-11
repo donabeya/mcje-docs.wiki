@@ -22,7 +22,7 @@
 - インストール後、起動構成を作成しておく
 
 ## 🗃️modファイル
-
+どちらかの方法で入れる
 ### 🔰Google Driveからダウンロード(初心者向き)
 1. [ここ](https://drive.google.com/drive/folders/1BNVIz0ZLtmxlmco238q0lV5oa3WciXop)からmods.zipをダウンロード
 2. neoforgeの起動構成にコピー
