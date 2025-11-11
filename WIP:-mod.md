@@ -10,16 +10,24 @@
 |immersive_aircraft|飛行機や飛行船などを追加するMOD. 今回はエリトラが使用不可なので重要な移動手段となる|1.4.1|
 |Mekanism|工業MOD. 鉱石を倍加させたり色々なツール類が追加|10.7.17.83|
 
+---
+
 # MODの導入方法
-## Neoforge
+## 🦊Neoforge
 
-## modファイル
+- [https://neoforged.net/](https://neoforged.net/)からダウンロード
+  - Minecraft Version: `1.21.1`
+  - Neoforge Version: `21.1.213` ちょっと古いかも？
 
-### Google Driveからダウンロード(初心者向き)
+- インストール後、起動構成を作成しておく
+
+## 🗃️modファイル
+
+### 🔰Google Driveからダウンロード(初心者向き)
 1. [ここ](https://drive.google.com/drive/folders/1BNVIz0ZLtmxlmco238q0lV5oa3WciXop)からmods.zipをダウンロード
 2. neoforgeの起動構成にコピー
 
-### Packwiz installで導入
+### 🤓Packwiz installで導入
 
 1. [mcje-container](https://github.com/donabeya/mcje-container)からリポジトリをclone
 2. [packwiz-installer-bootstrap](https://github.com/packwiz/packwiz-installer-bootstrap/)をダウンロード
@@ -29,3 +37,25 @@
 ```sh
 java -jar packwiz-installer-bootstrap.jar path/to/pack.toml
 ```
+
+---
+
+## ⚙️MOD設定⚙️
+> [!TIP]
+> MODの設定は任意ですが、快適に遊ぶためには変更しておくことをオススメします！
+
+## 軽量化
+- 起動構成の`config`フォルダから```itemTraderRenderLimit`の数値を変更する
+  - 値は少なければ少ないほど軽くなるが、オススメは2~4
+```diff
+[quality]
+	#Maximum number of items each Item Trader can renderBG (per-trade) as stock. Lower to decrease client-lag in trader-rich areas.
+	#Setting to 0 will disable item rendering entirely, so use with caution.
+	#Range: 0 -> 2147483647
+	#Default: 2147483647
++	itemTraderRenderLimit=2
+```
+
+
+
+
