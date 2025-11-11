@@ -38,6 +38,8 @@
 java -jar packwiz-installer-bootstrap.jar path/to/pack.toml
 ```
 
+以上！！！！
+
 ---
 
 ## ⚙️MOD設定⚙️
@@ -45,7 +47,7 @@ java -jar packwiz-installer-bootstrap.jar path/to/pack.toml
 > MODの設定は任意ですが、快適に遊ぶためには変更しておくことをオススメします！
 
 ## 軽量化
-- 起動構成の`config`フォルダから```itemTraderRenderLimit`の数値を変更する
+- 起動構成の`config`フォルダにある`lightmanscurrency-client.txt`の`itemTraderRenderLimit`の数値を変更する
   - 値は少なければ少ないほど軽くなるが、オススメは2~4
 ```diff
 [quality]
@@ -55,6 +57,30 @@ java -jar packwiz-installer-bootstrap.jar path/to/pack.toml
 	#Default: 2147483647
 +	itemTraderRenderLimit=2
 ```
+
+- 同じく`lightmanscurrency-client.txt`で、以下の項目を変更する
+  - 所持金が見やすくなる
+```diff
+[wallet_hud]
+	#Whether an overlay should be drawn on your HUD displaying your wallets current money amount.
+	#Default: true
+	enabled=true
+	
+	#The corner of the screen that the overlay should be drawn on.
+	#Options: TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT
+	#Default: BOTTOM_LEFT
+	displayCorner=BOTTOM_RIGHT
+	
+	#The position offset from the defined corner.
+	#Default: 5,-5
+	displayOffset=5,-5
+	
+	#Whether the wallets contents should be displayed as a coin item, or as value text.
+	#Options: ITEMS_WIDE, ITEMS_NARROW, TEXT
+	#Default: ITEMS_WIDE
++	displayType=TEXT
+```
+
 
 
 
