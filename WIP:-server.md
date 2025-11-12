@@ -5,7 +5,7 @@
 
 ## ソフトウェア
 |ソフトウェア|バージョン|備考|
-|:--:|:--:|:--:|
+|:--|:--|:--|
 |Minecraftバージョン|1.21.1|マイクラサーバー本体|
 |Neoforge|2.1.213|Modローダー|
 |ArchLinux (OS)|latest|サーバーOS (Proxmox LXC)|
@@ -15,4 +15,10 @@
 |Grafana|latest|可視化ツール|
 
 ## ハードウェア
+
+|ハードウェア|値|
+|:--|:--|
+|CPU|Intel CPU 6core|
+|RAM|10GB|
+|Storage|200GBくらい|
 
