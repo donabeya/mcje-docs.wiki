@@ -43,7 +43,7 @@ java -jar packwiz-installer-bootstrap.jar path/to/pack.toml
 
 ---
 
-## ⚙️MOD設定⚙️
+# ⚙️MOD設定⚙️
 > [!TIP]
 > MODの設定は任意ですが、快適に遊ぶためには変更しておくことをオススメします！
 
