@@ -10,6 +10,8 @@
 |immersive_aircraft|飛行機や飛行船などを追加するMOD. 今回はエリトラが使用不可なので重要な移動手段となる|1.4.1|
 |Mekanism|工業MOD. 鉱石を倍加させたり色々なツール類が追加|10.7.17.83|
 |camera mod|マイクラ内で写真撮影したり、PNGファイルを壁紙として貼り付けられる||
+|Simple Voice Chat|ワールド内で近くにいる人とVCができる||
+|Ping Wheel|FPSみたいに画面内にピンが立てられる。他人とも共有可能||
 
 ---
 
@@ -47,9 +49,11 @@ java -jar packwiz-installer-bootstrap.jar path/to/pack.toml
 > [!TIP]
 > MODの設定は任意ですが、快適に遊ぶためには変更しておくことをオススメします！
 
-## 軽量化
-- 起動構成の`config`フォルダにある`lightmanscurrency-client.txt`の`itemTraderRenderLimit`の数値を変更する
-  - 値は少なければ少ないほど軽くなるが、オススメは2~4
+## lightmanscurrency-client.txt
+- `起動構成フォルダ/config/lightmanscurrency-client.txt`の以下の項目を変更
+
+    > - `itemTraderRenderLimit`は商品棚のアイテムをどれだけ描画するか。オススメは2~4
+    > - `displayType`は財布を腰に下げている時に表示される金額を
 ```diff
 [quality]
 	#Maximum number of items each Item Trader can renderBG (per-trade) as stock. Lower to decrease client-lag in trader-rich areas.
@@ -57,11 +61,9 @@ java -jar packwiz-installer-bootstrap.jar path/to/pack.toml
 	#Range: 0 -> 2147483647
 	#Default: 2147483647
 +	itemTraderRenderLimit=2
-```
 
-- 同じく`lightmanscurrency-client.txt`で、以下の項目を変更する
-  - 所持金が見やすくなる
-```diff
+---中略---
+
 [wallet_hud]
 	#Whether an overlay should be drawn on your HUD displaying your wallets current money amount.
 	#Default: true
@@ -81,7 +83,6 @@ java -jar packwiz-installer-bootstrap.jar path/to/pack.toml
 	#Default: ITEMS_WIDE
 +	displayType=TEXT
 ```
-
 
 
 
