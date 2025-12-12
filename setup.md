@@ -8,6 +8,16 @@
 上記のタスクで分からないことがあれば鯖管まで
 
 ## 1. Tailscaleインストール
+
+> [!TIP]
+> # Tailscaleとは
+> ポイント・ツー・ポイントで暗号化を行うタイプのVPNでTailscaleはその設定をよしなにやってくれる.
+> 
+> Talscale Network内では独自のIPが割り振られ、同じTailscale Network内であれば通信できる（ローカルIPでやりとりするのと似ている）
+> 
+> また、異なるTailscale Networkであっても、デバイス共有機能を使えば通信が可能. よって、ポート開放せずにマイクラ鯖を公開可能（しかも暗号化されるので安心っつーわけですよ）
+
+
 1. [https://tailscale.com/download](https://tailscale.com/download)からOSに合わせたtailscaleをダウンロード
 
 2. 落としてきたexeファイルを起動してインストール
@@ -27,10 +37,3 @@
 
 6. アカウント登録を行ったメールアドレス宛にDevice Shareの招待が届くのでAccept!
 
-> [!TIP]
-> ### Tailscaleとは
-> ポイント・ツー・ポイントで暗号化を行うタイプのVPNでTailscaleはその設定をよしなにやってくれる.
-> 
-> Talscale Network内では独自のIPが割り振られ、同じTailscale Network内であれば通信できる（ローカルIPでやりとりするのと似ている）
-> 
-> また、異なるTailscale Networkであっても、デバイス共有機能を使えば通信が可能. よって、ポート開放せずにマイクラ鯖を公開可能（しかも暗号化されるので安心っつーわけですよ）
