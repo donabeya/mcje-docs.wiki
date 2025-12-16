@@ -30,15 +30,15 @@
 1. [ここ](https://drive.google.com/drive/folders/1BNVIz0ZLtmxlmco238q0lV5oa3WciXop)からmods.zipをダウンロード
 2. neoforgeの起動構成にコピー
 
-### 🤓Packwiz installで導入
-
-1. [mcje-container](https://github.com/donabeya/mcje-container)からリポジトリをclone
+### 🤓Packwiz installで導入(手軽で簡単)
+1. 起動構成の`mods`フォルダを削除
 2. [packwiz-installer-bootstrap](https://github.com/packwiz/packwiz-installer-bootstrap/)をダウンロード
     - Releaseから最新バージョンをクリック -> Assetsの`packwiz-installer-bootstrap.jar`をクリックして任意の場所にダウンロード
 3. ターミナルから上記の場所に移動して以下のコマンドを叩く
 
 ```sh
-java -jar packwiz-installer-bootstrap.jar path/to/pack.toml
+java -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/donabeya/mcje-container/refs/heads/main/release/minecraft/packwiz/pack.toml
+
 ```
 
 以上！！！！
