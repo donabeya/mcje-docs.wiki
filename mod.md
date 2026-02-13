@@ -20,7 +20,7 @@
 
 - [https://neoforged.net/](https://neoforged.net/)からダウンロード
   - Minecraft Version: `1.21.1`
-  - Neoforge Version: `21.1.213` ちょっと古いかも？
+  - Neoforge Version: `21.1.213` 
 
 - インストール後、起動構成を作成しておく
 
