@@ -37,7 +37,7 @@
 3. ターミナルから上記の場所に移動して以下のコマンドを叩く
 
 ```sh
-java -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/donabeya/mcje-container/refs/heads/main/release/minecraft/packwiz/pack.toml
+java -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/donabeya/packwiz/refs/heads/main/pack.toml
 
 ```
 
