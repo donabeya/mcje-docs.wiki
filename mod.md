@@ -62,7 +62,7 @@ java -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/dona
 	#Default: 2147483647
 +	itemTraderRenderLimit=2
 
----中略---
+~中略~
 
 [wallet_hud]
 	#Whether an overlay should be drawn on your HUD displaying your wallets current money amount.
