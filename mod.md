@@ -27,7 +27,7 @@
 ## 🗃️modファイル
 どちらかの方法で入れる
 ### 🔰Google Driveからダウンロード(初心者向き)
-1. [ここ](https://drive.google.com/drive/folders/1BNVIz0ZLtmxlmco238q0lV5oa3WciXop)からmods.zipをダウンロード
+1. 指定されたGoogle Driveからmods.zipをダウンロード
 2. neoforgeの起動構成にコピー
 
 ### 🤓Packwiz installで導入(手軽で簡単)
